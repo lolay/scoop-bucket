@@ -1,18 +1,18 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Clones and refreshes all repos for a GitHub organization",
   "homepage": "https://github.com/lolay/ghx",
   "license": "Apache-2.0",
   "bin": ["ghx.exe", "ghb.exe"],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lolay/ghx/releases/download/v0.4.0/ghx_0.4.0_windows_amd64.zip",
-      "hash": "bf694aeaab1b57e824ebb89e7a89c9d36bde041f046781ba91defe8d1898c4c2"
+      "url": "https://github.com/lolay/ghx/releases/download/v0.4.1/ghx_0.4.1_windows_amd64.zip",
+      "hash": "0185ab01ba8bf70c0963a36d9d65688371de4e65cae4b5015fc0bb510e3289b1"
     },
     "arm64": {
-      "url": "https://github.com/lolay/ghx/releases/download/v0.4.0/ghx_0.4.0_windows_arm64.zip",
-      "hash": "3209225aea6121e55ac283b7918528ba5bd1b60a15caa8d3f62c1b226d63762d"
+      "url": "https://github.com/lolay/ghx/releases/download/v0.4.1/ghx_0.4.1_windows_arm64.zip",
+      "hash": "2ed6b45b2ec0e4456b6ca821c7241ec400e4ecaf21faf0477861f67db5f2eb67"
     }
   },
   "checkver": {
